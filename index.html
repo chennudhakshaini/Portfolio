@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:0px;
+        }
+        .navbar{
+            display:flex;
+            justify-content: space-between;
+            align-items:center;
+            padding: 10px 30px;
+            font-family: sans-serif;
+        }
+        .logo-parent{
+            width:10%;
+        }
+        .navbar-links{
+            width:70%;
+            display: flex;
+            justify-content:space-evenly;
+        }
+        .navbar-links a{
+           color: cadetblue;
+           text-decoration: none;
+        }
+        .navbar-links a:hover{
+            color:black;
+        }
+        .lets-talk{
+            background-color: black;
+            color: white;
+            padding: 10px;
+            width:10%;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 25px;
+        }
+        .lets-talk:hover{
+            background-color: white;
+            color: black;
+            border: 1px solid black;
+        }
+         .web-developer-container{
+        font-family: sans-serif;
+        background-color: #00ffff22;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:2% 5%;
+        font-family: sans-serif;
+        font-size: smaller;
+       }
+       #about{
+        background-color: white;
+       }
+       .web-developer{
+        width: 50%;
+       }
+       .web-developer h1{
+        font-size: 1.5rem;
+       }
+       .web-developer p{
+        font-size: 1rem;
+        text-align: justify;
+       }
+       .my-profile{
+        width: 40%;
+       }
+       .web-developer-links a{
+        background-color:cadetblue;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 25px; 
+        margin:0px 10px ;
+       }
+       .web-developer-links a:hover{
+        background-color: black;
+        color: white;
+       }
+       .navbar{
+        position:sticky;
+        top:0px;
+        background-color: white;
+       }
+       .about-me{
+        width: 50%;
+        font-size:small;
+       }
+       .about-me p{
+        line-height: 1.8;
+        font-size: smaller;
+       }
+       .about-me h2{
+        font-size:medium;
+        color: cadetblue;
+       }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href=""class="logo-parent">
+            <img src="./logo.jpg" width="90%" alt="">
+        </a>
+        <div class="navbar-links">
+            <a href="">Home</a>
+            <a href="">About Us</a>
+            <a href="">Services</a>
+            <a href="">Skills</a>
+            <a href="">Work</a>
+            <a href="">Pricing</a>
+            <a href="">Testimonal</a>
+        </div>
+        <a href="" class="lets-talk">Let's talk</a>
+    </nav>
+    <div class="web-developer-container">
+        <div class="web-developer">
+            <h1>Hey! I am a student!</h1>
+            <p>I’m a student passionate about technology and programming. I enjoy learning new skills, especially in AI and software development, and love working on projects that challenge me. I have experience with Python and C, and I’m continuously exploring data science, machine learning, and emerging technologies. I’m dedicated, curious, and enjoy problem-solving and teamwork. 
+                I’m eager to connect with professionals and peers to collaborate, share knowledge, and grow in the tech industry.</p>
+            <div class="web-developer-links">
+                <a href="">LEARN MORE</a>
+                <a href="">HIRE ME</a>
+            </div>
+        </div>
+        <img class="my-profile" src="my-profile.webp" alt="">
+    </div>
+    <div class="web-developer-container" id="about">
+        <div class="about-my-profile">
+        <img  src="about-me-profile.webp" alt="">
+        <h3>Web Designer</h3>
+        <p>180+ Projects</p>
+        </div>
+
+        <div class="about-me">
+            <h3>About Me</h3>
+            <h2>I am a Passionate Web Designer</h2>
+            <p>Obviously I am a Web Designer. Web Developer with over 7 years of the best experience. Experienced with all stages of the development
+                 cycle for ourself dynamic web projects. The as opposed to using Content here, content here, making it look like readable English.</p>
+            <h2>Smart Work</h2>
+            <p>A part of the team that has built the front-end for an enterprise-level web application in AngularJS. I've been a part of a team that has built.</p>
+            <h2>Modern Work</h2>
+            <p>I've worked with a wide range of technologies, including MS SQL
+             Server and Python. One of my favorite characteristics of an employer is their passion for the work they are doing.</p>
+        </div>
+    </div>
+    
+</body>
+
+</html>
